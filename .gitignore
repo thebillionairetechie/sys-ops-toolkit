@@ -1,0 +1,4 @@
+backups/*
+logs/*
+!backups/.gitkeep
+!logs/.gitkeep
